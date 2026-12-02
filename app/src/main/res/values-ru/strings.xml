@@ -669,7 +669,7 @@
     <string name="about_update_not_published">Публичных релизов пока нет</string>
     <string name="about_update_unreachable">Не получилось достучаться до GitHub, попробуй позже</string>
     <string name="about_source">Исходный код</string>
-    <string name="about_source_summary">github.com/huecoder/md3-agent</string>
+    <string name="about_source_summary">github.com/W0rd3r566/DroidAssistant</string>
     <string name="about_license">Лицензия</string>
     <string name="about_license_summary">GNU GPL v3.0</string>
     <string name="about_third_party">Сторонние ресурсы</string>
@@ -695,8 +695,8 @@
     <string name="chat_tool_diagram">Схема %1$s</string>
     <string name="tools_show_diagram_title">Показать схему</string>
     <string name="tools_show_diagram_summary">Рисует планы и процессы блоками со стрелками</string>
-    <string name="phone_control_label">Управление телефоном MD3 Agent</string>
-    <string name="phone_control_description">Позволяет ассистенту MD3 Agent читать экран, нажимать, вводить текст и листать по вашей просьбе. Каждое действие требует подтверждения, если вы не разрешили его в настройках инструментов. С экрана ничего не уходит с телефона, кроме того что отправляется выбранной вами модели.</string>
+    <string name="phone_control_label">Управление телефоном DroidAssistant</string>
+    <string name="phone_control_description">Позволяет ассистенту DroidAssistant читать экран, нажимать, вводить текст и листать по вашей просьбе. Каждое действие требует подтверждения, если вы не разрешили его в настройках инструментов. С экрана ничего не уходит с телефона, кроме того что отправляется выбранной вами модели.</string>
     <string name="permission_phone_control">Управление телефоном</string>
     <string name="permission_phone_control_summary">Служба специальных возможностей, чтобы ассистент читал экран и нажимал за вас</string>
     <string name="tools_category_phone">Управление телефоном</string>
@@ -1207,4 +1207,18 @@
     <string name="usage_unpriced">У %1$d ответов нет цены, они учтены только в токенах</string>
     <string name="usage_empty">За этот период расходов нет</string>
     <string name="usage_empty_body">Токены и цены появятся здесь после ответов ассистента</string>
+    <string name="system_snapshot_title">Диагностика системы</string>
+    <string name="system_snapshot_summary">Заряд, память, накопитель и энергосбережение. Данные передаются выбранной модели после подтверждения.</string>
+    <string name="system_battery">Батарея</string>
+    <string name="system_temperature">Температура батареи</string>
+    <string name="system_memory">Свободная ОЗУ</string>
+    <string name="system_storage">Свободное место</string>
+    <string name="system_power_save">Энергосбережение</string>
+    <string name="system_enabled">Включено</string>
+    <string name="system_disabled">Выключено</string>
+    <string name="system_unknown">Недоступно</string>
+    <string name="system_refresh">Обновить</string>
+    <string name="system_battery_settings">Настройки энергосбережения</string>
+    <string name="system_storage_settings">Настройки накопителя</string>
+    <string name="system_local_note">Текущие показатели устройства. История расхода заряда по приложениям пока недоступна. Для рекомендаций попросите ассистента проанализировать состояние системы.</string>
 </resources>
