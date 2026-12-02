@@ -18,7 +18,7 @@ Release signing certificate SHA-256:
 cb008995cc135df3c309f66ca49963120806ae0b917e03057245c268e19b0ae3
 ```
 
-The signing key must remain private. Configure GitHub Actions secrets KEYSTORE_BASE64, KEYSTORE_PASSWORD, KEY_ALIAS and KEY_PASSWORD. The inherited release workflow tests the project, builds a release APK, checks the certificate and publishes tagged releases. Use JDK 17 and Android SDK platform 37. See the [upstream documentation](https://github.com/huecoder/MD3-Agent) for original features and build details.
+The signing key must remain private. Configure a single GitHub Actions secret DROID_SIGNING_BUNDLE containing the base64-encoded private ZIP with release.jks, password.txt and alias.txt. Run the release workflow on main with publish enabled to publish the first version. The inherited release workflow tests the project, builds a release APK, checks the certificate and publishes tagged releases. Use JDK 17 and Android SDK platform 37. See the [upstream documentation](https://github.com/huecoder/MD3-Agent) for original features and build details.
 
 ## Privacy and permissions
 
