@@ -5,6 +5,7 @@ on:
     branches:
       - main
     paths:
+      - 'app/src/**'
       - 'app/build.gradle.kts'
       - '.github/workflows/release.yml'
     tags:
@@ -73,8 +74,11 @@ jobs:
           } > keystore/keystore.properties
           rm keystore/bundle.zip keystore/password.txt keystore/alias.txt
 
-      - name: Test and build
-        run: ./gradlew --no-daemon testDebugUnitTest assembleRelease
+      - name: Run unit tests
+        run: ./gradlew --no-daemon testDebugUnitTest
+
+      - name: Build signed release APK
+        run: ./gradlew --no-daemon assembleRelease
 
       - name: Remove the signing key
         if: always()
