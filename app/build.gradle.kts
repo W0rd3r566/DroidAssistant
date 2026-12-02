@@ -18,11 +18,11 @@ android {
     compileSdk = 37
 
     defaultConfig {
-        applicationId = "dev.huecoder.md3agent"
+        applicationId = "dev.w0rd3r.droidassistant"
         minSdk = 29
         targetSdk = 36
-        versionCode = 13
-        versionName = "0.9.7"
+        versionCode = 1
+        versionName = "0.1.0"
 
         ndk { abiFilters += "arm64-v8a" }
     }

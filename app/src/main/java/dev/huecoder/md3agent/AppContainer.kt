@@ -201,6 +201,7 @@ class AppContainer(context: Context) {
             WebSearchTool(WebSearcher(httpClients)),
             ReadWebpageTool(PageFetcher(httpClients)),
             WeatherTool(httpClients),
+            dev.huecoder.md3agent.tools.system.SystemSnapshotTool(appContext),
             ReadScreenTool(screenContext),
             PhoneScreenTool(phoneControl),
             PhoneScreenshotTool(phoneControl, attachments),

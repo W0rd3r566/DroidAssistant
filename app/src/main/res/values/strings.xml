@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name" translatable="false">MD3 Agent</string>
+    <string name="app_name" translatable="false">DroidAssistant</string>
     <string name="settings_title">Settings</string>
     <string name="settings_section_assistant">Assistant</string>
     <string name="settings_section_chat">Chat</string>
@@ -676,7 +676,7 @@
     <string name="about_update_not_published">No public releases yet</string>
     <string name="about_update_unreachable">Couldn\'t reach GitHub, try again later</string>
     <string name="about_source">Source code</string>
-    <string name="about_source_summary">github.com/huecoder/md3-agent</string>
+    <string name="about_source_summary">github.com/W0rd3r566/DroidAssistant</string>
     <string name="about_license">License</string>
     <string name="about_license_summary">GNU GPL v3.0</string>
     <string name="about_third_party">Third-party assets</string>
@@ -702,8 +702,8 @@
     <string name="chat_tool_diagram">Diagram %1$s</string>
     <string name="tools_show_diagram_title">Show a diagram</string>
     <string name="tools_show_diagram_summary">Draws plans and processes as blocks with arrows</string>
-    <string name="phone_control_label">MD3 Agent phone control</string>
-    <string name="phone_control_description">Lets the MD3 Agent assistant read the screen and tap, type and scroll for you when you ask it to. Every action asks for your approval unless you allow it in the tool settings. Nothing from the screen leaves the phone except what is sent to your chosen model.</string>
+    <string name="phone_control_label">DroidAssistant phone control</string>
+    <string name="phone_control_description">Lets the DroidAssistant assistant read the screen and tap, type and scroll for you when you ask it to. Every action asks for your approval unless you allow it in the tool settings. Nothing from the screen leaves the phone except what is sent to your chosen model.</string>
     <string name="permission_phone_control">Phone control</string>
     <string name="permission_phone_control_summary">Accessibility service so the assistant can read the screen and tap for you</string>
     <string name="tools_category_phone">Phone control</string>
@@ -1206,4 +1206,18 @@
     <string name="usage_unpriced">%1$d replies have no price and count only as tokens</string>
     <string name="usage_empty">Nothing used in this period</string>
     <string name="usage_empty_body">Tokens and prices appear here after the assistant replies</string>
+    <string name="system_snapshot_title">System diagnostics</string>
+    <string name="system_snapshot_summary">Read battery, memory, storage and power-saving state; sends the snapshot to the selected model only after approval.</string>
+    <string name="system_battery">Battery</string>
+    <string name="system_temperature">Battery temperature</string>
+    <string name="system_memory">Available RAM</string>
+    <string name="system_storage">Available storage</string>
+    <string name="system_power_save">Battery saver</string>
+    <string name="system_enabled">Enabled</string>
+    <string name="system_disabled">Disabled</string>
+    <string name="system_unknown">Unavailable</string>
+    <string name="system_refresh">Refresh</string>
+    <string name="system_battery_settings">Battery saver settings</string>
+    <string name="system_storage_settings">Storage settings</string>
+    <string name="system_local_note">Live device snapshot. Per-app battery history is not available here. Ask the assistant to analyze the system snapshot if you want AI recommendations.</string>
 </resources>

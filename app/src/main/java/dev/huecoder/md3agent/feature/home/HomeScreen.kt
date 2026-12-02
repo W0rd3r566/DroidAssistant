@@ -55,6 +55,7 @@ fun HomeScreen(
     val viewModel = appViewModel { HomeViewModel(it.chats, it.settings, it.conversations, collection ?: ChatFilter.All) }
     val state by viewModel.state.collectAsStateWithLifecycle()
     var pickingModel by remember { mutableStateOf(false) }
+    var showSystem by remember { mutableStateOf(false) }
     val topBarScroll = TopAppBarDefaults.pinnedScrollBehavior()
     var dialog by remember { mutableStateOf<HomeDialog?>(null) }
     val snackbar = remember { SnackbarHostState() }
@@ -95,6 +96,9 @@ fun HomeScreen(
                     }
                 },
                 actions = {
+                    if (!state.isSelecting && collection == null) {
+                        TextButton(onClick = { showSystem = true }) { Text(stringResource(R.string.system_snapshot_title), maxLines = 1) }
+                    }
                     if (state.isSelecting) {
                         BarAction(MaterialSymbols.Rounded.Select_all, R.string.home_select_all, viewModel::selectAll)
                         state.selection.singleOrNull()?.takeIf { state.filter != ChatFilter.Trash }?.let { only ->
@@ -162,6 +166,7 @@ fun HomeScreen(
         }
     }
 
+    if (showSystem) SystemDashboard(onDismiss = { showSystem = false })
     HomeDialogHost(dialog, state, viewModel, onChange = { dialog = it })
     if (pickingModel) {
         ModelPickerSheet(

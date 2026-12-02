@@ -66,7 +66,7 @@
                 <category android:name="android.intent.category.BROWSABLE" />
                 <data
                     android:host="oauth"
-                    android:scheme="md3agent" />
+                    android:scheme="droidassistant" />
             </intent-filter>
             <intent-filter>
                 <action android:name="android.intent.action.SEND" />
