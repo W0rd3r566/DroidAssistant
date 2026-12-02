@@ -47,24 +47,20 @@ jobs:
 
       - name: Restore the signing key
         env:
-          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
-          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
-          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
-          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+          SIGNING_BUNDLE: ${{ secrets.DROID_SIGNING_BUNDLE }}
         run: |
-          : "${KEYSTORE_BASE64:?Missing KEYSTORE_BASE64 secret}"
-          : "${KEYSTORE_PASSWORD:?Missing KEYSTORE_PASSWORD secret}"
-          : "${KEY_ALIAS:?Missing KEY_ALIAS secret}"
-          : "${KEY_PASSWORD:?Missing KEY_PASSWORD secret}"
+          : "${SIGNING_BUNDLE:?Missing DROID_SIGNING_BUNDLE secret}"
           umask 077
           mkdir keystore
-          printf '%s' "$KEYSTORE_BASE64" | tr -d '[:space:]' | base64 --decode > keystore/release.jks
+          printf '%s' "$SIGNING_BUNDLE" | tr -d '[:space:]' | base64 --decode > keystore/bundle.zip
+          unzip -q keystore/bundle.zip -d keystore
           {
             printf 'storeFile=keystore/release.jks\n'
-            printf 'storePassword=%s\n' "$KEYSTORE_PASSWORD"
-            printf 'keyAlias=%s\n' "$KEY_ALIAS"
-            printf 'keyPassword=%s\n' "$KEY_PASSWORD"
+            printf 'storePassword=%s\n' "$(cat keystore/password.txt)"
+            printf 'keyAlias=%s\n' "$(cat keystore/alias.txt)"
+            printf 'keyPassword=%s\n' "$(cat keystore/password.txt)"
           } > keystore/keystore.properties
+          rm keystore/bundle.zip keystore/password.txt keystore/alias.txt
 
       - name: Test and build
         run: ./gradlew --no-daemon testDebugUnitTest assembleRelease
